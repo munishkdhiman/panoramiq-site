@@ -41,17 +41,16 @@
 }
 .logo:hover { opacity: 0.8; }
 
-/* Logo — white on dark hero, dark when scrolled over light sections */
+/* Logo image — PNG swapped via JSX, no filter needed */
 .logoImg {
-  height: 44px;
+  height: 32px;
   width: auto;
   display: block;
   object-fit: contain;
-  filter: brightness(0) invert(1);
-  transition: filter 0.3s ease;
+  transition: opacity 0.3s ease;
 }
 .scrolled .logoImg {
-  filter: none;
+  opacity: 1;
 }
 
 /* ══ CENTRE: Glass pill — absolutely centred, links only ══ */
