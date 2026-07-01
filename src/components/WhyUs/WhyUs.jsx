@@ -4,7 +4,7 @@ import styles from './WhyUs.module.css'
 const paragraphs = [
   {
     id: 'who',
-    text: 'Studio 360° is a spatial capture studio by Gesture Research, India\'s leading 360° documentation company. We create navigable digital environments from physical spaces — hospital wards, factory floors, heritage monuments, and luxury showrooms — and deliver them as a single link that works on any device, anywhere in the world.',
+    text: 'Panoramiq is a spatial capture studio by Gesture Research, India\'s leading 360° documentation company. We create navigable digital environments from physical spaces — hospital wards, factory floors, heritage monuments, and luxury showrooms — and deliver them as a single link that works on any device, anywhere in the world.',
   },
   {
     id: 'what',
@@ -37,7 +37,7 @@ export default function WhyUs() {
             <p className="t-label section-label">About Us</p>
             <h2 className={`t-lg ${styles.title}`}>
               About<br />
-              <em className={styles.titleItalic}>Studio 360°.</em>
+              <em className={styles.titleItalic}>Panoramiq.</em>
             </h2>
             <p className={`t-body-sm ${styles.tagline}`}>
               Spatial capture for the world's most ambitious spaces.

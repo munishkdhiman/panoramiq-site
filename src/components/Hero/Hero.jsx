@@ -270,8 +270,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
         >
-          Welcome to Studio{' '}
-          <em className={styles.headlineItalic}>360°</em>
+          Welcome to{' '}
+          <em className={styles.headlineItalic}>Panoramiq</em>
           <br />
           Experience your space, virtually.
         </motion.h1>

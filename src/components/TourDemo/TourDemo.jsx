@@ -172,7 +172,7 @@ export default function TourDemo() {
               <em className={styles.titleItalic}> receive.</em>
             </h2>
             <p className={`t-body-sm ${styles.sub}`}>
-              Every Studio 360° project is delivered as a fully navigable
+              Every Panoramiq project is delivered as a fully navigable
               digital environment — not a video, not a slideshow.
               Your clients drag, explore and zoom in real time,
               from any device, with zero friction.
