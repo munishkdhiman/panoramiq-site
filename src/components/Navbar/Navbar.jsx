@@ -34,13 +34,16 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
       >
-        {/* ── Left: Logo floating free ── */}
+        {/* ── Left: Logo — icon + text ── */}
         <a href="#hero" className={styles.logo} onClick={e => go(e, '#hero')}>
           <img
-            src={scrolled ? '/images/panoramiq_logo_dark.png' : '/images/panoramiq_logo_light.png'}
-            alt="Panoramiq"
-            className={styles.logoImg}
+            src="/images/panoramiq_icon.svg"
+            alt=""
+            className={styles.logoIcon}
           />
+          <span className={styles.logoText}>
+            <span className={styles.logoLight}>panora</span><span className={styles.logoBold}>miq</span>
+          </span>
         </a>
 
         {/* ── Centre: Dark glass pill — links only, absolutely centred ── */}

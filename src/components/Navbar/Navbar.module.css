@@ -34,6 +34,7 @@
 .logo {
   display: flex;
   align-items: center;
+  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
   z-index: 2;
@@ -41,16 +42,37 @@
 }
 .logo:hover { opacity: 0.8; }
 
-/* Logo image — PNG swapped via JSX, no filter needed */
-.logoImg {
-  height: 32px;
-  width: auto;
+/* Logo icon — currentColor auto-inherits white/dark from parent */
+.logoIcon {
+  height: 28px;
+  width: 28px;
   display: block;
   object-fit: contain;
-  transition: opacity 0.3s ease;
+  filter: brightness(0) invert(1);      /* white on dark hero */
+  transition: filter 0.3s ease;
+  flex-shrink: 0;
 }
-.scrolled .logoImg {
-  opacity: 1;
+.scrolled .logoIcon {
+  filter: none;                          /* dark when scrolled */
+}
+
+/* Wordmark text */
+.logoText {
+  font-family: 'DM Sans', -apple-system, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+.scrolled .logoText {
+  color: #04080F;
+}
+.logoLight {
+  font-weight: 300;
+}
+.logoBold {
+  font-weight: 700;
 }
 
 /* ══ CENTRE: Glass pill — absolutely centred, links only ══ */
