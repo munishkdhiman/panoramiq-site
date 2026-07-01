@@ -123,7 +123,7 @@ export default function ContactCTA() {
               </div>
               <div>
                 <p className={styles.contactType}>Offices</p>
-                <p className={styles.contactVal}>Mumbai, India · Dubai, UAE</p>
+                <p className={styles.contactVal}>Gurgaon, India · Dubai, UAE</p>
               </div>
             </div>
 

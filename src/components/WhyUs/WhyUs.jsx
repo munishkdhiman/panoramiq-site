@@ -12,7 +12,7 @@ const paragraphs = [
   },
   {
     id: 'where',
-    text: 'With on-ground teams across India and the UAE, we serve clients in two of the world\'s fastest-growing markets for spatial technology. From our studios in Mumbai to our operations hub in Dubai, every project is managed directly — no agency hand-off, no outsourcing, no compromise on quality.',
+    text: 'With on-ground teams across India and the UAE, we serve clients in two of the world\'s fastest-growing markets for spatial technology. From our studios in Gurgaon to our operations hub in Dubai, every project is managed directly — no agency hand-off, no outsourcing, no compromise on quality.',
   },
   {
     id: 'how',
