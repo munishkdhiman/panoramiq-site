@@ -43,7 +43,7 @@ export default function Footer() {
           {/* Brand column */}
           <div className={styles.brand}>
             <img
-              src="/images/studio360_logo_light.svg"
+              src="/images/panoramiq_logo_light.svg"
               alt="Panoramiq by Gesture Research"
               className={styles.logoMark}
             />

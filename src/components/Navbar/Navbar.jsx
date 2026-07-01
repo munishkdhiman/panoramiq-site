@@ -37,7 +37,7 @@ export default function Navbar() {
         {/* ── Left: Logo floating free ── */}
         <a href="#hero" className={styles.logo} onClick={e => go(e, '#hero')}>
           <img
-            src="/images/studio360_logo_dark.svg"
+            src="/images/panoramiq_logo_light.svg"
             alt="Panoramiq"
             className={styles.logoImg}
           />
