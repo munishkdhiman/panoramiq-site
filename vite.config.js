@@ -4,8 +4,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig(({ command }) => ({
   plugins: [react()],
 
-  // '/' for local dev — '/orbisspatial/' for GitHub Pages production build
-  base: command === 'build' ? '/orbisspatial/' : '/',
+  // Always '/' — Vercel serves from root (not a GitHub Pages subdirectory)
+  base: '/',
 
   build: {
     // Lower chunk size warning to 400kB
