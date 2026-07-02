@@ -270,10 +270,9 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
         >
-          Welcome to{' '}
-          <em className={styles.headlineItalic}>Panoramiq</em>
+          India's Leading <em className={styles.headlineItalic}>VR Shoot</em>
           <br />
-          Experience your space, virtually.
+          & 3D Scanning Studio
         </motion.h1>
 
         {/* Tech tagline */}
@@ -283,7 +282,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.55, duration: 0.7 }}
         >
-          India's leading 360° spatial capture studio.
+          Get your virtual tour now
         </motion.p>
 
         {/* ── Service cards — replace CTA position ── */}
